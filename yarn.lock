@@ -408,9 +408,9 @@
     tslib "^2.6.2"
 
 "@aws-sdk/credential-providers@^3.1078.0":
-  version "3.1180.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1180.0.tgz#702bd8117ac3f6699992916e8eb084a3c885fba5"
-  integrity sha512-qBy0qE0KVwuHxiQePvfmCVQhgwr9TYMgKWeL2fkq/KALrq87GpFGlIQSD2tc3kP38MlV13runx7Knh7yRHG6/g==
+  version "3.1181.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1181.0.tgz#c0e5a469b78111e1d549f12f757eebe180c7f163"
+  integrity sha512-wpvO8RupHVj1ETrxRIQmyojpdxGWMkjRhxosxvPtj9dFWLEraNAun2YN4l2eQZUZRoFotEcE7EknmiN2FbCfmQ==
   dependencies:
     "@aws-sdk/core" "^3.981.2"
     "@aws-sdk/credential-provider-cognito-identity" "^3.972.85"
