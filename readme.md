@@ -34,7 +34,7 @@ and **the squash-commit title decides whether a new version is published**
 |---|---|
 | `fix: …` / `fix(deps): …` | patch release |
 | `feat: …` | minor release |
-| `feat!: …` or a `BREAKING CHANGE:` footer | major release |
+| a `BREAKING CHANGE:` footer in the squash body | major release (a `feat!: …` title alone releases nothing: the `!` is not parsed) |
 | `chore: …`, `docs: …`, `refactor: …`, or a plain title (e.g. Renovate's default `Update dependency x to vY`) | **no release** — the merge publishes nothing |
 
 **Merging a dep-update PR (Renovate/Dependabot)?** The default squash title

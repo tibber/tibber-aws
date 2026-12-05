@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true,
+    "fa-platform-plugin@tibber-claude-plugins": true,
+    "platform-engineering-skills@tibber-claude-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "tibber-claude-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "tibber/claude-plugins"
+      }
+    }
+  },
+  "autoMemoryEnabled": false
+}
