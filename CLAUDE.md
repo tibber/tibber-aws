@@ -2,15 +2,17 @@
 
 `@tibber/tibber-aws`, the TypeScript wrapper around AWS SDK v3 that Tibber's Node services import for SNS topics, SQS
 queues and their listeners, S3, Secrets Manager, Lambda and RDS IAM tokens. Published to GitHub Packages. Org-wide
-conventions come from the `fa-platform-plugin` skills enabled in `.claude/settings.json`; start with
-`engineering-conventions`.
+conventions come from the plugins enabled in `.claude/settings.json`.
+
+**This repository is public.** Keep internal hostnames, internal service and repository names, ticket ids and
+internal process (deploy tooling, chat channels) out of code, docs, ADRs, commit messages and pull request bodies.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
 | `src/index.ts` | The public API; anything not exported here is internal |
-| `src/queue/` | `Topic`, `Queue`, `QueueSubjectListener` (subject routing, retries) and `snsMessage.ts` (the gzip/brotli message format shared with Tibber.Services.Utilities) |
+| `src/queue/` | `Topic`, `Queue`, `QueueSubjectListener` (subject routing, retries) and `snsMessage.ts` (the gzip/brotli message format, shared with Tibber's .NET services: change it on both sides) |
 | `src/s3/`, `src/secrets/`, `src/lambda/`, `src/rds/` | One folder per AWS service. `secrets/syncSecrets.ts` is loaded by path through `sync-rpc` (`getSecretCollection.ts`): renaming or moving it breaks only at runtime |
 | `test/` | Jest tests against AWS emulated by Floci. Jest runs the compiled `dist/test/*test.js`: a test in a subfolder never runs, and a deleted test keeps running until `yarn clean` |
 | `doc/adr/` | Architecture Decision Records, numbered `NNNN-title.md` |
